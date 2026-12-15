@@ -32,7 +32,7 @@ Built and used on a real channel, in public:
 | Promo clip system + placement rules | — | ✅ |
 | Pre-render + pre-upload QC checklists | — | ✅ |
 
-**Get the Full Kit ($49 founding price):** PAYHIP_AVATAR_URL
+**Get the Full Kit ($49 founding price):** https://payhip.com/b/DpsTb
 **Books + tools:** https://the1obsidian.github.io/obsidian-shop/
 **Generate your own fight clips:** https://happywon-studio.pages.dev
 **Community:** https://discord.gg/YZTPCbgVPg
